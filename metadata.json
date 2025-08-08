@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Adventure: A Dynamic Text RPG",
+  "description": "An interactive text-based adventure game where the story and visuals are generated in real-time by Gemini and Imagen. Now available in English and Japanese.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
